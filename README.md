@@ -136,6 +136,3 @@ The proposed benefits are hypothetical. The [full findings](docs/business_findin
 - The manual slicer check confirmed that Line B and High carried across pages and that clearing the selections restored the 540-ticket baseline. An authenticated PostgreSQL Import refresh in a separate Desktop copy also passed all six SQL-to-DAX benchmark scenarios. The portfolio PBIX opens with the bundled snapshot.
 - The case models one reporting snapshot. Add status-transition history for historical backlog analysis and collect asset operating hours to compare failure rates. Validate the proposed intake, escalation, and priority rules with process owners before a real pilot.
 
-## Share the portfolio
-
-Keep the repository layout intact so the report, screenshots, and supporting files remain linked from this README. Include `powerbi/maintenance_dashboard.pbix` as the ready-to-open report and keep the PBIP file beside its `.Report` and `.SemanticModel` folders. Git ignores the alternate local PBIX save, Power BI local caches, and private `.env` files.
